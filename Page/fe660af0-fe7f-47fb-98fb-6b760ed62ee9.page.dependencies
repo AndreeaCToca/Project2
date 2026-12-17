@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "componentDetails": [
+      {
+        "definitionId": "09e81fb3-2102-4f65-94f9-b710ce98facf",
+        "name": "Flex Layout",
+        "version": "0.0.5"
+      },
+      {
+        "definitionId": "10ed2773-e7bc-4432-8aec-7f948357c438",
+        "name": "Text",
+        "version": "0.0.7"
+      },
+      {
+        "definitionId": "099e2bdc-cb42-48ce-9aff-5144dd861f76",
+        "name": "Icon",
+        "version": "0.1.0"
+      }
+    ]
+  }
+}

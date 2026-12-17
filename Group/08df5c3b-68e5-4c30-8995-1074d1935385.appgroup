@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "id": "08df5c3b-68e5-4c30-8995-1074d1935385",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "appId": "6b23c08da0481e9943759eaf",
+    "description": "test",
+    "roleIds": [
+      "08df5c3b-5d80-40d3-8242-e2b5c6f4c31d"
+    ],
+    "workspaceId": "8a765369-1a78-4163-86fb-151206e115b0",
+    "resourceId": "08df5c3b-68e5-4c30-8995-1074d1935385",
+    "name": "group1"
+  }
+}

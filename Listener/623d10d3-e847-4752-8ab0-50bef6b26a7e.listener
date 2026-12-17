@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "id": "623d10d3-e847-4752-8ab0-50bef6b26a7e",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "listenerId": "623d10d3-e847-4752-8ab0-50bef6b26a7e",
+    "public": false,
+    "apiKeys": [
+      {
+        "name": "DefaultKey",
+        "expirationDate": "2027-12-16T12:41:05Z",
+        "key": "9fb1331e-8fa8-41d0-9999-f7370dff97d2"
+      },
+      {
+        "name": "toca.app.80b2056b-150b-44b0-b5de-9baba363e0bd",
+        "expirationDate": "2100-01-01T00:00:00Z",
+        "key": "1c2ad3bc-bce7-44cf-8085-0d351793f7d9"
+      }
+    ],
+    "inputs": [
+      {
+        "key": "index",
+        "type": "String"
+      },
+      {
+        "key": "customer_Id",
+        "type": "String"
+      },
+      {
+        "key": "first_Name",
+        "type": "String"
+      },
+      {
+        "key": "last_Name",
+        "type": "String"
+      },
+      {
+        "key": "company",
+        "type": "String"
+      },
+      {
+        "key": "city",
+        "type": "String"
+      },
+      {
+        "key": "country",
+        "type": "String"
+      },
+      {
+        "key": "phone_1",
+        "type": "String"
+      },
+      {
+        "key": "phone_2",
+        "type": "String"
+      },
+      {
+        "key": "email",
+        "type": "String"
+      },
+      {
+        "key": "subscription_Date",
+        "type": "String"
+      },
+      {
+        "key": "website",
+        "type": "String"
+      }
+    ],
+    "workflowId": "758a31c9-759a-4d39-a710-3c9c47d23a65",
+    "deactivated": false,
+    "workspaceId": "8a765369-1a78-4163-86fb-151206e115b0",
+    "resourceId": "623d10d3-e847-4752-8ab0-50bef6b26a7e",
+    "name": "add_customers_500000_table_row-1"
+  }
+}

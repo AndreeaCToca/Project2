@@ -18,16 +18,95 @@
         "hidden": false,
         "restricted": false,
         "parameters": []
+      },
+      {
+        "id": "ea9aa133-a837-4059-bb95-7b3b013b64e9",
+        "pageId": "6b23d888a0481e9943759ecf",
+        "pageEntityId": "042532a1-8431-4475-a80e-34a82758c1b8",
+        "slug": "my-account",
+        "name": "My Account",
+        "hidden": false,
+        "restricted": false,
+        "parameters": []
+      },
+      {
+        "id": "c855636a-ca5f-43f5-959d-f1da03fb0aba",
+        "pageId": "6b23d888a0481e9943759ece",
+        "pageEntityId": "7abad0c9-202d-46aa-b070-5e0ba05fe6cd",
+        "slug": "login",
+        "name": "login",
+        "hidden": false,
+        "restricted": false,
+        "parameters": []
       }
     ],
-    "dependencies": [],
+    "dependencies": [
+      {
+        "entityId": "80d7c08b-e24b-4d42-be88-7e5b1dd5454d",
+        "type": "datastore",
+        "meta": {
+          "projectId": null,
+          "datastoreType": "Internal"
+        }
+      },
+      {
+        "entityId": "add_customers_500000_table_row-1",
+        "type": "listener",
+        "meta": {
+          "apiKey": "1c2ad3bc-bce7-44cf-8085-0d351793f7d9"
+        }
+      },
+      {
+        "entityId": "update_customers_500000_table_row-1",
+        "type": "listener",
+        "meta": {
+          "apiKey": "3d34c88f-28a2-47a9-a012-1ab8ea7b561e"
+        }
+      },
+      {
+        "entityId": "delete_customers_500000_table_row-1",
+        "type": "listener",
+        "meta": {
+          "apiKey": "bd6da220-80e6-4253-8800-3e981d480db6"
+        }
+      }
+    ],
     "parameters": [
       {
         "key": "viewportMigration",
         "type": "Boolean",
         "value": true
+      },
+      {
+        "key": "defaultGroupIds",
+        "type": "Array",
+        "value": ["08df5c3b-68e5-4c30-8995-1074d1935385"]
+      },
+      {
+        "key": "anonGroupIds",
+        "type": "Array",
+        "value": []
       }
     ],
+    "auth": {
+      "trackGroupsAndRoles": true,
+      "appTeamId": "c686422b-4680-4e5f-821c-d2389801c0c6",
+      "secret": "bbca700ea5b9e756a6345a3da0113e96",
+      "provider": {
+        "type": "UserPassProvider",
+        "usernameField": "username",
+        "passwordField": "password",
+        "loginPageId": "c855636a-ca5f-43f5-959d-f1da03fb0aba",
+        "allowRegistration": true,
+        "requireApproval": false,
+        "approvalField": "approved",
+        "useAccessToken": false,
+        "autoRegister": false
+      },
+      "isOAuthProvider": false,
+      "isUserPassProvider": true,
+      "isOpenIdProvider": false
+    },
     "favicon": "",
     "theme": {
       "palette": {

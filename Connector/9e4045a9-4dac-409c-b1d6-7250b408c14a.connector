@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "id": "9e4045a9-4dac-409c-b1d6-7250b408c14a",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "instanceId": "9e4045a9-4dac-409c-b1d6-7250b408c14a",
+    "connectorDefinitionId": "8d609f42-e654-4430-b7c2-c086f4690b67",
+    "inputMapping": {},
+    "config": [
+      {
+        "key": "route",
+        "type": "String",
+        "value": "connector-182efd00-d15d-4343-a60c-f8cfe8cd4c10"
+      }
+    ],
+    "responses": {
+      "42c6f85a-8924-4e34-bb81-fe90e4a5ae70": {
+        "responseId": "42c6f85a-8924-4e34-bb81-fe90e4a5ae70",
+        "outputMapping": {},
+        "generatorId": "0a77992b-7498-4b5e-81d0-066b3e9837f1",
+        "config": {}
+      }
+    },
+    "workflowId": "758a31c9-759a-4d39-a710-3c9c47d23a65",
+    "enabled": true,
+    "workspaceId": "8a765369-1a78-4163-86fb-151206e115b0",
+    "resourceId": "9e4045a9-4dac-409c-b1d6-7250b408c14a",
+    "name": "9e4045a9-4dac-409c-b1d6-7250b408c14a"
+  }
+}
