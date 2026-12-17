@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "id": "06333011-6e3e-47f0-9451-40abc4987982",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "projectId": "06333011-6e3e-47f0-9451-40abc4987982",
+    "description": "test",
+    "deactivated": false,
+    "actionGroups": [],
+    "workspaceId": "8a765369-1a78-4163-86fb-151206e115b0",
+    "resourceId": "06333011-6e3e-47f0-9451-40abc4987982",
+    "name": "auto"
+  }
+}
