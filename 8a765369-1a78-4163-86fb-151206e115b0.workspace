@@ -1,0 +1,18 @@
+{
+  "metadata": {
+    "id": "8a765369-1a78-4163-86fb-151206e115b0",
+    "platformVersion": "10.0.0",
+    "schemaVersion": "1.0.0"
+  },
+  "content": {
+    "id": "8a765369-1a78-4163-86fb-151206e115b0",
+    "accent": "#1f13ad",
+    "route": "project2",
+    "description": "new project",
+    "cmsEnabled": false,
+    "versioning": true,
+    "workspaceId": "8a765369-1a78-4163-86fb-151206e115b0",
+    "resourceId": "8a765369-1a78-4163-86fb-151206e115b0",
+    "name": "Project2"
+  }
+}
